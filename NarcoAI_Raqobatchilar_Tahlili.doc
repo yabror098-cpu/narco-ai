@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Narco AI - Raqobatchilar tahlili</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      color: #111827;
+      line-height: 1.45;
+      margin: 36px;
+    }
+    h1 {
+      color: #0c1e4a;
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+    h2 {
+      color: #1e3a8a;
+      font-size: 20px;
+      margin-top: 26px;
+      border-bottom: 1px solid #dbeafe;
+      padding-bottom: 6px;
+    }
+    h3 {
+      color: #0c1e4a;
+      font-size: 16px;
+      margin-top: 18px;
+    }
+    p {
+      font-size: 13.5px;
+      margin: 8px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      font-size: 12.5px;
+    }
+    th {
+      background: #0c1e4a;
+      color: white;
+      text-align: left;
+      padding: 9px;
+      border: 1px solid #0c1e4a;
+    }
+    td {
+      padding: 8px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .note {
+      background: #eff6ff;
+      border-left: 4px solid #1e3a8a;
+      padding: 12px;
+      margin: 14px 0;
+    }
+    .strong {
+      font-weight: bold;
+      color: #0c1e4a;
+    }
+    ul {
+      margin-top: 6px;
+      font-size: 13.5px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .small {
+      color: #475569;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Narco AI - Raqobatchilar va analoglar tahlili</h1>
+  <p class="small">Loyiha: Narco AI / NQNT - narkotika savdosiga qarshi nazorat tizimi</p>
+
+  <div class="note">
+    <p><span class="strong">Qisqa xulosa:</span> Narco AI oddiy ommaviy SaaS emas. Tizim vakolatli davlat tashkilotlari, xavfsizlik xizmatlari va huquqni muhofaza qiluvchi organlar uchun shartnoma asosida joriy etiladigan maxsus nazorat platformasidir.</p>
+  </div>
+
+  <h2>1. Narco AI nima qiladi?</h2>
+  <p>
+    Narco AI ko'cha, chegara hududi va o'tish postlarida narkotik savdosi, zakladchik/kuryer faoliyati, qurolli holatlar va shubhali harakatlarni kamera, anonim murojaat, AI tahlil va operativ xabar berish orqali aniqlashga qaratilgan tizim.
+  </p>
+
+  <h3>Asosiy modullar</h3>
+  <ul>
+    <li>Kamera nazorati va computer vision orqali shubhali holatlarni aniqlash.</li>
+    <li>Anonim murojaat kanali - fuqaro xabari operatorlar guruhiga yuboriladi.</li>
+    <li>AI Agent - murojaat, kamera, lokatsiya va bazalarni birlashtirib voqea kartochkasi yaratadi.</li>
+    <li>Courier Risk Scoring - kuryer/zakladchik ehtimolini risk ball orqali baholash.</li>
+    <li>GIS xarita - hotspot, marshrut va xavfli hududlarni ko'rsatish.</li>
+    <li>Face ID, ANPR, GPS va CRM integratsiyalari.</li>
+  </ul>
+
+  <h2>2. Asosiy raqobatchilar va analoglar</h2>
+  <table>
+    <tr>
+      <th>Platforma / tizim</th>
+      <th>Davlat / bozor</th>
+      <th>Asosiy funksiyalar</th>
+      <th>Narco AI bilan farqi</th>
+    </tr>
+    <tr>
+      <td><b>ProkAI</b></td>
+      <td>Qozog'iston</td>
+      <td>Internet va Telegramdagi narkosavdoni AI orqali aniqlash, online narkomarket va dropper hisoblarni topish.</td>
+      <td>ProkAI asosan online savdoga kuchli. Narco AI esa online murojaat + kamera + lokatsiya + operativ signalni birlashtiradi.</td>
+    </tr>
+    <tr>
+      <td><b>Crypto Trace</b></td>
+      <td>Qozog'iston</td>
+      <td>Kripto hamyonlar, pul oqimi, drop hisoblar va yakuniy foyda oluvchilarni aniqlash.</td>
+      <td>Crypto Trace moliyaviy izga ixtisoslashgan. Narco AI kuryer marshruti va real hududiy monitoring bilan qo'shimcha qiymat beradi.</td>
+    </tr>
+    <tr>
+      <td><b>Cybernadzor</b></td>
+      <td>Qozog'iston</td>
+      <td>Narkotik saytlar, Telegram kanal, bot va online reklama resurslarini monitoring va bloklash.</td>
+      <td>Cybernadzor kontent bloklash tizimi. Narco AI esa voqea yaratish, operatorga uzatish va hududiy xavfni ko'rsatishga yo'naltirilgan.</td>
+    </tr>
+    <tr>
+      <td><b>Oculus / Vepr / Roskomnadzor monitoring</b></td>
+      <td>Rossiya</td>
+      <td>Taqiqlangan kontent, rasm, video va matnlarni avtomatik aniqlash; narkotik reklama va propaganda monitoringi.</td>
+      <td>Rossiya tizimlari ko'proq kontent nazoratiga qaratilgan. Narco AI real operativ holat va kuryer tarmog'ini aniqlashga yaqin.</td>
+    </tr>
+    <tr>
+      <td><b>AIPSIN AntiNarkotiki</b></td>
+      <td>Rossiya / Belarus / EAEU</td>
+      <td>Narkotiklar bo'yicha ma'lumot bazalari, qidiruv va ekspert axborot tizimi.</td>
+      <td>AIPSIN ma'lumotnoma va qidiruv tizimi. Narco AI esa real vaqt monitoring va voqea boshqaruvini qo'shadi.</td>
+    </tr>
+    <tr>
+      <td><b>PenLink / Cobwebs</b></td>
+      <td>AQSh / xalqaro</td>
+      <td>OSINT, telefon yozuvlari, lokatsiya, internet ma'lumotlari va digital evidence asosida jinoyat tarmoqlarini ochish.</td>
+      <td>Juda kuchli tergov platformasi. Narco AI mahalliy davlat ehtiyojiga mos, kamera va anonim murojaatni birlashtirgan amaliy model.</td>
+    </tr>
+    <tr>
+      <td><b>Sayari</b></td>
+      <td>AQSh / xalqaro</td>
+      <td>Kompaniya egalik zanjiri, trade flow, moliyaviy va sanksiya ma'lumotlari orqali narkotrafik tarmoqlarini aniqlash.</td>
+      <td>Sayari xalqaro moliyaviy va korporativ tarmoqqa kuchli. Narco AI shahar/post darajasidagi operativ aniqlashga yo'naltirilgan.</td>
+    </tr>
+    <tr>
+      <td><b>Skopenow</b></td>
+      <td>AQSh / xalqaro</td>
+      <td>Internet va social media orqali shaxslar, aloqalar va tarmoqlarni tergov qilish.</td>
+      <td>Skopenow OSINT tergov vositasi. Narco AI OSINTdan tashqari kamera, GPS, murojaat va CRM bilan ishlaydi.</td>
+    </tr>
+    <tr>
+      <td><b>VerusAI</b></td>
+      <td>AQSh</td>
+      <td>Law enforcement uchun AI agent: ma'lumot qidirish, tahlil qilish, hisobot yozish, alert berish.</td>
+      <td>VerusAI AI tergov yordamchisi. Narco AI esa aynan narkotik savdosi va kuryer/zakladchik faoliyatiga vertikal ixtisoslashadi.</td>
+    </tr>
+  </table>
+
+  <h2>3. Davlatlar bo'yicha yondashuv</h2>
+  <table>
+    <tr>
+      <th>Davlat / hudud</th>
+      <th>Asosiy yondashuv</th>
+      <th>Narco AI uchun xulosa</th>
+    </tr>
+    <tr>
+      <td><b>Qozog'iston</b></td>
+      <td>Telegram, narkosaytlar, AI monitoring, Crypto Trace, ProkAI, drop hisoblar va kripto hamyonlarni aniqlash.</td>
+      <td>Bizga online monitoring + moliyaviy iz + kuryer xaritasini qo'shish kerak.</td>
+    </tr>
+    <tr>
+      <td><b>Rossiya / EAEU</b></td>
+      <td>Taqiqlangan kontent monitoringi, narkotik reklama bloklash, ma'lumot bazalari va ko'p bosqichli qidiruv tizimlari.</td>
+      <td>Kontent monitoringi foydali, lekin Narco AI real hududiy operativ boshqaruv bilan ajralishi kerak.</td>
+    </tr>
+    <tr>
+      <td><b>AQSh / xalqaro</b></td>
+      <td>OSINT, lokatsiya, telefon, moliya, kompaniya va trade-flow ma'lumotlari orqali katta jinoyat tarmoqlarini ochish.</td>
+      <td>Narco AI ham tarmoqni ko'rishi kerak: kuryer, lokatsiya, transport, murojaat va pul izlari bitta voqeada bog'lanadi.</td>
+    </tr>
+    <tr>
+      <td><b>O'zbekiston uchun imkoniyat</b></td>
+      <td>Mahalliy shahar, mahalla, post va chegara kontekstida tezkor monitoring tizimi kerak.</td>
+      <td>Narco AI mahalliy til, mahalliy idoralar, anonim murojaat va kameralar bilan integratsiyalashgani uchun ustun bo'lishi mumkin.</td>
+    </tr>
+  </table>
+
+  <h2>4. Narco AI'ning raqobatchilardan farqi</h2>
+  <table>
+    <tr>
+      <th>Yo'nalish</th>
+      <th>Ko'p analoglarda</th>
+      <th>Narco AI pozitsiyasi</th>
+    </tr>
+    <tr>
+      <td>Online monitoring</td>
+      <td>Telegram, sayt, reklama va botlarni topish.</td>
+      <td>Online signal anonim murojaat va kamera signali bilan bog'lanadi.</td>
+    </tr>
+    <tr>
+      <td>Kuryer aniqlash</td>
+      <td>Ko'pincha alohida tergov jarayoni.</td>
+      <td>Courier Risk Scoring va marshrut tahlili orqali avtomatik risk baholash.</td>
+    </tr>
+    <tr>
+      <td>Hududiy nazorat</td>
+      <td>Ko'proq markaziy kontent yoki ma'lumot bazasi.</td>
+      <td>Ko'cha, post va chegara kesimida real vaqt monitoring.</td>
+    </tr>
+    <tr>
+      <td>Anonim murojaat</td>
+      <td>Ayrim tizimlarda alohida kanal.</td>
+      <td>Fuqaro xabari operator guruhiga keladi va keyin AI Agent voqeaga bog'laydi.</td>
+    </tr>
+    <tr>
+      <td>Operativ natija</td>
+      <td>Ko'proq tahlil yoki monitoring.</td>
+      <td>Vazifa: voqea kartochkasi, ustuvorlik, operatorga signal, patrulga yo'naltirish.</td>
+    </tr>
+  </table>
+
+  <h2>5. Narco AI uchun professional funksiyalar</h2>
+  <ul>
+    <li><b>Courier Risk Scoring:</b> kuryer yoki zakladchik ehtimolini harakat, joy, vaqt, murojaat va kamera signali asosida ballaydi.</li>
+    <li><b>Route & Hotspot Analytics:</b> takroriy marshrutlar, qisqa to'xtashlar va zakladka ehtimoli yuqori hududlarni chiqaradi.</li>
+    <li><b>Entity Graph Investigation:</b> shaxs, transport, lokatsiya, telefon, murojaat va pul izlarini bitta grafikda bog'laydi.</li>
+    <li><b>Anonymous Tip Correlation:</b> fuqarodan kelgan murojaatni kamera va oldingi hodisalar bilan solishtiradi.</li>
+    <li><b>Evidence Package Generation:</b> har bir holat uchun kamera fragmenti, vaqt, joy, dalil va AI tavsiyadan iborat voqea kartochkasi yaratadi.</li>
+  </ul>
+
+  <h2>6. Himoyada aytiladigan qisqa javob</h2>
+  <div class="note">
+    <p>
+      "Bizning raqobatchilarimiz Qozog'istonda ProkAI, Crypto Trace va Cybernadzor; xalqaro bozorda PenLink, Sayari, Skopenow va VerusAI kabi tizimlar. Ular online monitoring, OSINT, moliyaviy iz va tergov tahliliga kuchli. Narco AI'ning farqi - biz bularni mahalliy operativ modelga moslab, kamera nazorati, anonim murojaat, AI Agent, kuryer risk scoring va GIS xarita bilan birlashtiramiz."
+    </p>
+  </div>
+
+  <h2>7. Qisqa SWOT</h2>
+  <table>
+    <tr>
+      <th>Kuchli tomon</th>
+      <th>Zaif tomon</th>
+      <th>Imkoniyat</th>
+      <th>Xavf</th>
+    </tr>
+    <tr>
+      <td>Mahalliy ehtiyojga mos, kamera + murojaat + AI Agent modeli.</td>
+      <td>Hozir MVP bosqichida, barcha AI modullar hali to'liq ishga tushmagan.</td>
+      <td>Davlat tashkilotlari bilan pilot hududlarda sinash va shartnoma asosida kengaytirish.</td>
+      <td>Shaxsiy ma'lumotlar, qonuniy ruxsat, audit va noto'g'ri foydalanish xavfi.</td>
+    </tr>
+  </table>
+
+  <h2>8. Manbalar</h2>
+  <ul>
+    <li>ProkAI / Crypto Trace: https://vlast.kz/novosti/67126-v-kazahstane-vnedrat-dva-ii-proekta-po-protivodejstviu-narkoprestupnosti.html</li>
+    <li>Cybernadzor va Telegram monitoring: https://centralmedia24.kz/telegram-pod-kontrolem-kak-v-kazahstane-sledyat-za-onlajn-prodazhej-narkotikov/</li>
+    <li>Sayari Counternarcotics: https://sayari.com/government/counternarcotics/</li>
+    <li>PenLink Law Enforcement: https://www.penlink.com/law-enforcement/</li>
+    <li>Skopenow Law Enforcement: https://www.skopenow.com/law-enforcement</li>
+    <li>VerusAI: https://leotechnologies.com/verusai/</li>
+  </ul>
+</body>
+</html>

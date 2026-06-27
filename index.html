@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Narco AI — narkotika savdosiga qarshi nazorat tizimi">
+  <title>Narco AI — Narkotika savdosiga qarshi nazorat tizimi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="#" class="logo">
+          <img src="assets/logo.png" alt="Narco AI" class="logo-img">
+        </a>
+        <ul class="nav-links">
+          <li><a href="#haqida">Tizim haqida</a></li>
+          <li><a href="#imkoniyatlar">Imkoniyatlar</a></li>
+          <li><a href="#qayerda">Qayerda</a></li>
+          <li><a href="#hamkorlik">Hamkorlik</a></li>
+          <li><a href="#anonim">Anonim murojat</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#anonim" class="btn btn-anon">Murojat yuborish</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menyu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#haqida">Tizim haqida</a>
+      <a href="#imkoniyatlar">Imkoniyatlar</a>
+      <a href="#qayerda">Qayerda</a>
+      <a href="#hamkorlik">Hamkorlik</a>
+      <a href="#anonim">Anonim murojat</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="container">
+      <div class="hero-grid hero-grid-simple">
+        <div class="hero-content">
+          <div class="hero-badge">Narco AI platformasi</div>
+          <h1>Narco AI — <span>narkotika savdosiga qarshi nazorat tizimi</span></h1>
+          <p class="hero-desc">
+            Ko'chalar, chegara hududlari va o'tish postlarida narkotik moddalar hamda
+            qurolli holatlarni sun'iy intellekt va kameralar yordamida real vaqtda aniqlash,
+            qayd etish va tegishli idoralarga xabar berish tizimi.
+          </p>
+          <div class="hero-actions">
+            <a href="#hamkorlik" class="btn btn-primary">Xizmatdan foydalanish →</a>
+            <a href="#anonim" class="btn btn-anon">Anonim murojat</a>
+          </div>
+        </div>
+        <div class="monitor-wrap">
+          <div class="monitor">
+            <div class="monitor-header">
+              <div class="monitor-dots"><span></span><span></span><span></span></div>
+              <div class="monitor-title">NARCO AI MONITORING</div>
+              <div class="monitor-live">JONLI</div>
+            </div>
+            <div class="monitor-screen">
+              <div class="camera-grid">
+                <div class="camera-feed"><span class="camera-label">Ko'cha</span><div class="camera-scene">🏙️</div></div>
+                <div class="camera-feed active">
+                  <span class="camera-label">O'tish posti</span>
+                  <div class="camera-scene">🚧</div>
+                  <div class="detection-box" style="top:30%;left:25%;width:45%;height:50%;">
+                    <span class="detection-label">⚠ ANIQLANDI</span>
+                  </div>
+                </div>
+                <div class="camera-feed"><span class="camera-label">Chegara</span><div class="camera-scene">🛂</div></div>
+                <div class="camera-feed"><span class="camera-label">Ko'cha</span><div class="camera-scene">🌆</div></div>
+              </div>
+              <div class="alert-panel">
+                <span class="alert-icon">🚨</span>
+                <div class="alert-text">
+                  <strong>Signal yuborildi — tegishli idoraga</strong>
+                  <span>Real vaqtda qayd etildi</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tizim haqida -->
+  <section class="section" id="haqida">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-tag">Tizim haqida</div>
+        <h2>Narco AI nima qiladi?</h2>
+        <p>Kameralar, sun'iy intellekt va fuqarolar xabarlari orqali xavfli holatlarni oldindan aniqlaydi.</p>
+      </div>
+      <div class="tasks-grid">
+        <div class="task-card fade-up">
+          <span class="task-code">01</span>
+          <h3>Kamera orqali aniqlash</h3>
+          <p>Qurol, narkotik va shubhali harakatlarni avtomatik kuzatish.</p>
+        </div>
+        <div class="task-card fade-up">
+          <span class="task-code">02</span>
+          <h3>Anonim murojatlar</h3>
+          <p>Fuqarolar maxfiy tarzda xavfli holat haqida ma'lumot berishi mumkin.</p>
+        </div>
+        <div class="task-card fade-up">
+          <span class="task-code">03</span>
+          <h3>AI tahlil</h3>
+          <p>Barcha ma'lumotlarni birlashtirib, tegishli organlarga yo'naltirish.</p>
+        </div>
+        <div class="task-card fade-up">
+          <span class="task-code">04</span>
+          <h3>Yuz tanish</h3>
+          <p>Qidiruvdagi shaxslarni kameralar orqali aniqlash.</p>
+        </div>
+        <div class="task-card fade-up">
+          <span class="task-code">05</span>
+          <h3>Link orqali</h3>
+          <p>Xavfli holat aniqlanganda darhol tegishli xizmatlarga xabar berish.</p>
+        </div>
+        <div class="task-card fade-up">
+          <span class="task-code">06</span>
+          <h3>Hisobot va tahlil</h3>
+          <p>Statistika, xarita va kunlik hisobotlar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Imkoniyatlar -->
+  <section class="section modules-section" id="imkoniyatlar">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-tag">Imkoniyatlar</div>
+        <h2>Asosiy imkoniyatlar</h2>
+      </div>
+      <div class="features-simple fade-up">
+        <div class="feature-simple">
+          <span class="feature-simple-icon">📹</span>
+          <div>
+            <h3>Kamera nazorati</h3>
+            <p>Ko'cha, chegara va postlardagi kameralardan real vaqtda video tahlil.</p>
+          </div>
+        </div>
+        <div class="feature-simple">
+          <span class="feature-simple-icon">💊</span>
+          <div>
+            <h3>Narkotik aniqlash</h3>
+            <p>Savdo, iste'mol belgilari va shubhali harakatlarni avtomatik qayd etish.</p>
+          </div>
+        </div>
+        <div class="feature-simple">
+          <span class="feature-simple-icon">🔫</span>
+          <div>
+            <h3>Qurol aniqlash</h3>
+            <p>Qurol va xavfli buyumlarni kamera tasviridan aniqlash.</p>
+          </div>
+        </div>
+        <div class="feature-simple">
+          <span class="feature-simple-icon">🤖</span>
+          <div>
+            <h3>AI Agent</h3>
+            <p>Signallarni birlashtirib, voqea yaratish va ustuvorlik belgilash.</p>
+          </div>
+        </div>
+        <div class="feature-simple">
+          <span class="feature-simple-icon">👤</span>
+          <div>
+            <h3>Yuz va transport tanish</h3>
+            <p>Shaxslar va avtomobil raqamlarini bazaga taqqoslash.</p>
+          </div>
+        </div>
+        <div class="feature-simple">
+          <span class="feature-simple-icon">🗺️</span>
+          <div>
+            <h3>Xarita va analitika</h3>
+            <p>Hodisalar xaritasi, issiqliq zonalar va hisobotlar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Qayerda -->
+  <section class="section" id="qayerda">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-tag">Qo'llanish hududlari</div>
+        <h2>Qayerda ishlatiladi?</h2>
+      </div>
+      <div class="zones-grid">
+        <div class="zone-card fade-up">
+          <div class="zone-image streets">🏙️<span class="zone-badge">Ko'chalar</span></div>
+          <div class="zone-body">
+            <h3>Shahar ko'chalari</h3>
+            <p>Narkotik savdo va qurol xavfini shahar markazlarida kuzatish.</p>
+          </div>
+        </div>
+        <div class="zone-card fade-up">
+          <div class="zone-image border">🛂<span class="zone-badge">Chegara</span></div>
+          <div class="zone-body">
+            <h3>Chegara hududlari</h3>
+            <p>Davlat chegarasida noqonuniy o'tkazmalarni oldini olish.</p>
+          </div>
+        </div>
+        <div class="zone-card fade-up">
+          <div class="zone-image checkpoint">🚧<span class="zone-badge">Postlar</span></div>
+          <div class="zone-body">
+            <h3>O'tish postlari</h3>
+            <p>Transport va yo'lovchilarni avtomatik tekshirish.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Hamkorlik modeli -->
+  <section class="section partnership-section" id="hamkorlik">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-tag">Hamkorlik modeli</div>
+        <h2>Faqat vakolatli tashkilotlar uchun</h2>
+        <p>Narco AI ommaviy sotiladigan mahsulot emas. Tizim davlat tashkilotlari va xavfsizlik xizmatlari bilan shartnoma asosida joriy etiladi.</p>
+      </div>
+      <div class="partnership-grid fade-up">
+        <div class="partnership-card">
+          <div class="partnership-name">1. Tahlil</div>
+          <div class="partnership-period">Talab va hudud o'rganiladi</div>
+          <ul class="partnership-features">
+            <li>Tashkilot ehtiyoji aniqlanadi</li>
+            <li>Hudud va xavf darajasi baholanadi</li>
+            <li>Qonuniy ruxsat va reglament tekshiriladi</li>
+          </ul>
+        </div>
+        <div class="partnership-card featured">
+          <div class="partnership-badge">Asosiy bosqich</div>
+          <div class="partnership-name">2. Pilot</div>
+          <div class="partnership-period">Cheklangan hududda sinov</div>
+          <ul class="partnership-features">
+            <li>Anonim murojat moduli ishga tushiriladi</li>
+            <li>Kamera va AI integratsiyasi sinovdan o'tkaziladi</li>
+            <li>Operatorlar guruhi bilan tezkor aloqa yo'lga qo'yiladi</li>
+          </ul>
+        </div>
+        <div class="partnership-card">
+          <div class="partnership-name">3. Joriy etish</div>
+          <div class="partnership-period">Shartnoma asosida kengaytirish</div>
+          <ul class="partnership-features">
+            <li>Dashboard, CRM va hisobotlar sozlanadi</li>
+            <li>GPS, Face ID va tegishli bazalar ulanadi</li>
+            <li>Audit va xavfsizlik talablari nazorat qilinadi</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Anonim murojat -->
+  <section class="section anon-section" id="anonim">
+    <div class="container">
+      <div class="anon-grid">
+        <div class="anon-info fade-up">
+          <div class="section-tag">Anonim murojat</div>
+          <h2>Xavfli holat haqida murojat qiling</h2>
+          <p>Formani to'ldiring — murojatingiz darhol operatorlar guruhiga yuboriladi. Manzil yozing yoki jonli GPS yuboring. Shaxsingiz oshkor etilmaydi.</p>
+          <div class="anon-features">
+            <div class="anon-feature">
+              <div class="anon-feature-icon">🔒</div>
+              <div><h4>To'liq maxfiylik</h4><p>Shaxs ma'lumotlari saqlanmaydi</p></div>
+            </div>
+            <div class="anon-feature">
+              <div class="anon-feature-icon">📍</div>
+              <div><h4>Lokatsiya</h4><p>Manzil yozing yoki jonli GPS yuboring</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="anon-form-card fade-up">
+          <h3>Murojat yuborish</h3>
+          <div class="anon-privacy">🔒 Sizning shaxsingiz hech qanday holatda oshkor etilmaydi.</div>
+          <div class="form-error server-hint" id="serverHint" style="display:none;margin-top:0;margin-bottom:12px;"></div>
+          <form id="anonForm">
+            <div class="form-group">
+              <label for="category">Kategoriya *</label>
+              <select id="category" name="category" required>
+                <option value="">Tanlang</option>
+                <option value="narkotik">Narkotik savdo</option>
+                <option value="qurol">Qurolli holat</option>
+                <option value="shaxs">Shubhali shaxs</option>
+                <option value="transport">Shubhali transport</option>
+                <option value="boshqa">Boshqa</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="description">Tavsif *</label>
+              <textarea id="description" name="description" placeholder="Nima sodir bo'layotganini yozing..." required></textarea>
+            </div>
+            <div class="form-group">
+              <label for="location">Manzil (qisqa yozing)</label>
+              <input type="text" id="location" name="location" placeholder="Masalan: Mirzo Ulug'bek, Bunyodkor ko'chasi 45">
+              <p class="form-hint">Voqea sodir bo'lgan joyni yozing — ko'cha, mahalla yoki orientir.</p>
+            </div>
+            <div class="form-group">
+              <label>Joylashuv</label>
+              <div class="location-box">
+                <button type="button" class="btn btn-loc" id="getLocationBtn">📍 Joylashuvni oling</button>
+                <button type="button" class="btn btn-loc btn-loc-secondary" id="pickOnMapBtn">🗺️ Xaritada qo'lda belgilash</button>
+                <div class="location-status" id="locationStatus">Joylashuvni oling yoki xaritadan tanlang</div>
+                <div class="location-map-wrap" id="locationMapWrap" hidden>
+                  <div id="locationMap" class="location-map"></div>
+                  <p class="form-hint map-drag-hint">Pin noto'g'ri bo'lsa — xaritada sudrab to'g'ri joyga qo'ying.</p>
+                </div>
+              </div>
+              <input type="hidden" id="latitude" name="latitude">
+              <input type="hidden" id="longitude" name="longitude">
+              <input type="hidden" id="locationAccuracy" name="locationAccuracy">
+              <p class="form-hint">Telefondan ochsangiz GPS aniqroq. Kompyuterda xato bo'lishi mumkin — xaritada tuzating.</p>
+            </div>
+            <button type="submit" class="btn btn-anon" id="anonSubmitBtn" style="width:100%;justify-content:center;">Murojat yuborish</button>
+          </form>
+          <div class="form-error" id="anonError"></div>
+          <div class="form-success" id="anonSuccess"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-tag">Savollar</div>
+        <h2>Ko'p so'raladigan savollar</h2>
+      </div>
+      <div class="faq-list fade-up">
+        <div class="faq-item">
+          <div class="faq-question">Narco AI kimlar uchun?<span class="faq-icon">+</span></div>
+          <div class="faq-answer">Tizim huquqni muhofaza qiluvchi organlar — IIB, DXX va chegara xizmatlari uchun mo'ljallangan. Fuqarolar esa anonim xabar berish orqali yordam bera oladi.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Anonim xabar haqiqatan maxfiy mi?<span class="faq-icon">+</span></div>
+          <div class="faq-answer">Ha. Sizning shaxsingiz hech qanday holatda oshkor etilmaydi. Xabar faqat tergov maqsadida ishlatiladi.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Qaysi hududlarda ishlaydi?<span class="faq-icon">+</span></div>
+          <div class="faq-answer">Shahar ko'chalari, chegara hududlari va o'tish postlarida. Kameralar orqali 24/7 nazorat olib boriladi.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-simple">
+        <a href="#" class="logo logo-footer-wrap">
+          <img src="assets/logo.png" alt="Narco AI" class="logo-img-footer">
+        </a>
+        <p>Narco AI — narkotika savdosiga qarshi nazorat tizimi. Real vaqtda aniqlash va xabar berish platformasi.</p>
+        <p class="footer-disclaimer">Tizim faqat vakolatli davlat organlari uchun. © 2026 Narco AI</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
